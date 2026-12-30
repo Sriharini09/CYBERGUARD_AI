@@ -1,0 +1,7 @@
+Flask
+flask-cors
+google-play-scraper
+joblib
+numpy
+pandas
+scikit-learn
